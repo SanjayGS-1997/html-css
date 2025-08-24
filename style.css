@@ -1,0 +1,372 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+body{
+    height: auto;
+    font-family: "Montserrat", sans-serif;
+}
+
+span{
+    display: inline-block;
+}
+
+/* HEADER */
+header{
+    padding: 20px 0px;
+    background-color: #750DB5;
+    color: #ffff;
+}
+
+.container{
+    width: 80%;
+    margin: 0px auto;
+
+}
+
+.header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-wrapper h4{
+    font-size: 32px;
+}
+
+.header-wrapper nav a{
+    color: #ffff;
+}
+
+/* .header-wrapper nav a:not(a:nth-child(3)){
+    margin-right: 30px;
+} */
+
+/* .header-wrapper nav a:nth-child(3){
+    margin-right: 0px;
+} */
+
+.header-wrapper nav{
+    display: flex;
+    gap: 30px;
+}
+
+/* my try - banner*/
+/* MAIN-BODY */
+/* .main-body{
+    width: 80%;
+    margin: 0px auto;
+    display: flex;
+    margin-top: 50px;
+}
+
+section .main-body .main-body-left h3{
+    margin-bottom: 25px;
+    line-height: 1.7;
+    font-size: 50px;
+}
+
+section .main-body .main-body-left p{
+    font-size: 19px;
+    margin-bottom: 20px;
+    line-height: 2;
+}
+
+#career{
+    color: #750DB5;
+}
+
+section .main-body .main-body-left .row-buttons{
+    display: flex;
+    gap: 130px;
+    align-items: center;
+}
+
+section .main-body .main-body-left .row-buttons a{
+    font-size: 19px;
+}
+
+#row-buttons-1{
+    color: white;
+    border: 2px solid gold;
+    padding: 10px 30px;
+    border-radius: 12px;
+    background-color: orange;
+}
+
+#row-buttons-2{
+    color: black;
+} */
+
+/* javid */
+/* BANNER */
+.banner{
+    padding: 100px 0px;
+}
+
+.banner-wrapper{
+    display: flex;
+    align-items: center;
+}
+
+#career{
+    color: #750DB5;
+}
+
+.banner-wrapper > div{
+    width: 50%;
+}
+
+.banner-wrapper > div:nth-child(2) img{
+    width: 100%;
+}
+
+.banner-wrapper h1{
+    font-size: 40px;
+    line-height: 70px;
+    font-weight: 600;
+    /* margin-bottom: 35px; */
+}
+
+.banner-wrapper p{
+    font-size: 18px;
+    color: #505050;
+    margin: 35px 0px;
+    line-height: 37px;
+}
+
+.banner-wrapper > div:nth-child(1) > div{
+    display: flex;
+    gap:40px;
+}
+
+.banner-wrapper a{
+    font-size: 18px;
+    padding: 15px 50px;
+    color: #333333;
+    border-radius: 12px;
+}
+
+.banner-wrapper > div:nth-child(1) > div a:nth-child(1){
+    background-color: #FFA92C;
+    color: #ffff;
+    box-shadow: 0px 4px 20px 0px #FFA92C;
+}
+
+/* my try - jobs */
+/* COURSE */
+/* .courses{
+    margin-bottom: 300px;
+}
+
+.course-wrapper > h1{
+    padding: 30px 0px;
+    font-weight: 600;
+    font-size: 35px;
+}
+
+.course-wrapper h2{
+    font-weight: 600;
+}
+
+.course-details{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.course-details h2{
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.course-details p{
+    padding-bottom: 10px;
+    line-height: 25px;
+    font-size: 14px;
+}
+
+.course-details > div{
+    width: 31%;
+    height: auto;
+    color: #ffff;
+    padding: 25px 20px;
+    border-radius: 20px;
+}
+
+.course-details > div div{
+    display: flex;
+    gap: 30px;
+}
+
+.course-details > div p:nth-child(1){
+    color: #ffff;
+    border: 2px solid #ffff;
+    border-radius: 10px;
+    padding: 0px 10px;
+    position: relative;
+    bottom: 3px;
+    align-self: center;
+}
+
+.course-details > div div p:hover{
+    background-color: #FFA92C;
+}
+
+.course-details > div div p a:hover{
+    color: #000000;
+}
+
+.course-details > div:nth-child(1){
+    background-color: #0C445C;
+}
+.course-details > div:nth-child(2){
+    background-color: #5B2C98;
+}
+.course-details > div:nth-child(3){
+    background-color: #7F3219;
+}
+
+.course-details a{
+    color: #ffff;
+    font-size: 14px;
+}
+
+
+footer{
+    background-color: rgba(219, 219, 219, 0.5);
+    padding: 25px 0px;
+}
+
+ footer h3{
+    color: #5959e2;
+    font-weight: 600;
+    text-align: center;
+ } */
+
+ /* javid - jobs */
+ .jobs{
+    padding: 80px 0px;
+ }
+
+ .jobs h2{
+    margin-bottom: 40px;
+ }
+
+ .jobs-wrapper{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+ }
+
+ .jobs-wrapper > div{
+    width: 32%;
+    padding: 25px;
+    color: #ffff;
+    border-radius: 20px;
+ }
+
+ .jobs-wrapper > div img{
+    margin-bottom: 20px;
+ }
+
+ .jobs-wrapper > div h3{
+    margin-bottom: 15px;
+ }
+
+ .jobs-wrapper > div span{
+    margin-bottom: 20px;
+ }
+
+ .jobs-wrapper > div p{
+    margin-bottom: 20px;
+ }
+
+ .jobs-wrapper > div:nth-child(1){
+    background-color: #0C445C;
+ }
+
+ .jobs-wrapper > div:nth-child(2){
+    background-color: #5B2C98;
+ }
+
+ .jobs-wrapper > div:nth-child(3){
+    background-color: #7F3219;
+ }
+
+ .job-btn{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+ }
+
+ .job-btn a{
+    color: #ffff;
+    border: 1px solid #fff;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: transparent;
+ }
+
+ .job-btn a:hover{
+    background-color: #FFA92C;
+    color: #333333;
+}
+
+ footer{
+    padding: 25px 0px;
+    background-color: #D6D6D6;
+    text-align: center;
+    color: #4254F4;
+}
+
+/* @media rule */
+
+@media only screen and (min-width: 1100px) {
+    .banner-wrapper h1{
+        font-size: 48px;
+    }
+  }
+
+  @media only screen and (max-width: 998px) {
+    .banner-wrapper{
+        flex-direction: column;
+    }
+    .banner-wrapper > div{
+        width: 100%;
+        text-align: center;
+    }
+    .banner-wrapper > div:nth-child(1) > div{
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+
+    .jobs-wrapper > div:nth-child(1), 
+    .jobs-wrapper > div:nth-child(2){
+        width: 48%;
+        margin-bottom: 20px;
+    }
+
+    .jobs-wrapper > div:nth-child(3){
+        width: 100%;
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .header-wrapper{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .jobs-wrapper > div:nth-child(1), 
+    .jobs-wrapper > div:nth-child(2), 
+    .jobs-wrapper > div:nth-child(2){
+        width: 100%;
+    }
+  }
